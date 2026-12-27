@@ -1,0 +1,10 @@
+name: ara4999
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Design Atlas — trilingual catalog of the 99 ARA 49xx Design, Objects & Interiors agents with search and theme/role filters (ARA 4999, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4999:
+    main: src/main.cr
